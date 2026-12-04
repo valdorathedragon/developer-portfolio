@@ -4,6 +4,20 @@
 
 ---
 
+## Project Structure
+
+```text
+DeveloperPortfolio/
+├── Linux/         # Q1 — CO1 | System profile and Linux command outputs
+├── ShellScripts/  # Q2 — CO2 | Bash automation scripts
+├── API/           # Q3 — CO3 | API response JSON and Python script
+├── Portfolio/     # Q4 — CO4 | Resume PDF, roadmap, LinkedIn screenshot
+├── Screenshots/   # Supporting screenshots for all sections
+└── README.md      # Project overview
+```
+
+---
+
 ## Repository Index
 
 | Repository                                                                    | Description                              | Tech Stack        | Status |
@@ -23,20 +37,19 @@ Git / GitHub [███████░░░] 70%
 
 ## Learning Roadmap
 
-See [LEARNING_ROADMAP.md](./docs/LEARNING_ROADMAP.md) for my full 6-semester plan.
+See [LEARNING_ROADMAP.md](./Portfolio/LEARNING_ROADMAP.md) for my full 6-semester plan.
 
 ## Progress Tracker
 
-See [PROGRESS.md](./docs/PROGRESS.md) for coding platform progress.
+See [PROGRESS.md](./Portfolio/PROGRESS.md) for coding platform progress.
 
-
-<<div align="center">
+<div align="center">
 
 <p>
   <a href="https://valdorathedragon.github.io/developer-portfolio/">
     <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-38BDF8?style=for-the-badge&logo=githubpages&logoColor=0f172a" alt="Live Portfolio" />
   </a>
-  <a href="./assets/docs/Resume.pdf">
+  <a href="./Portfolio/Resume.pdf">
     <img src="https://img.shields.io/badge/RESUME_PDF-10B981?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" />
   </a>
   <a href="https://www.linkedin.com/in/vedant-srivastava-945123404">
